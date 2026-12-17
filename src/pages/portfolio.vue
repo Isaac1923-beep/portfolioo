@@ -59,10 +59,10 @@
         </h1>
         <div class="w-24 h-px bg-white mx-auto mb-6"></div>
         <p class="text-zinc-400 text-lg md:text-xl mb-2 animate-fade-in-delay">
-          Étudiant en BTS SIO — Option SLAM
+          Étudiant en Licence Pro Web
         </p>
         <p class="text-zinc-600 text-sm mb-10 animate-fade-in-delay-2">
-          Développeur passionné · Solutions Logicielles et Applications Métier
+          Développeur passionné · Développement Web
         </p>
         <button @click="scrollTo('projets')"
           class="border border-white px-8 py-3 text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 animate-fade-in-delay-3">
@@ -82,8 +82,7 @@
               Salut, moi c'est <span class="text-white font-semibold">Abdou Isaac</span>
             </p>
             <p class="text-zinc-400 leading-relaxed">
-              Je suis actuellement étudiant en <span class="text-white font-semibold">BTS SIO</span> dans l'option <span class="text-white font-semibold">SLAM</span> (Solutions Logicielles et Applications Métier).
-            </p>
+              Je suis actuellement étudiant en <span class="text-white font-semibold">Licence Pro Web</span> </p>
             <p class="text-zinc-400 leading-relaxed">
               Passionné par le développement et les nouvelles technologies, découvrez ici mes projets et compétences.
             </p>
@@ -91,22 +90,6 @@
               class="inline-block border border-white px-6 py-3 text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 mt-4">
               Télécharger mon CV
             </a>
-          </div>
-          <div class="border border-zinc-800 rounded-lg p-8 bg-zinc-950">
-            <h3 class="text-xl font-semibold mb-6 text-white">Qu'est-ce que le BTS SIO ?</h3>
-            <p class="text-zinc-400 mb-6 text-sm leading-relaxed">
-              Le BTS SIO forme en deux ans aux métiers de l'informatique avec deux spécialités :
-            </p>
-            <div class="space-y-4">
-              <div class="border-l-2 border-white pl-4">
-                <h4 class="font-semibold text-white mb-1">Option SLAM (ma filière)</h4>
-                <p class="text-sm text-zinc-500">Solutions Logicielles et Applications Métier</p>
-              </div>
-              <div class="border-l-2 border-zinc-700 pl-4">
-                <h4 class="font-semibold text-zinc-400 mb-1">Option SISR</h4>
-                <p class="text-sm text-zinc-500">Solutions d'Infrastructure, Systèmes et Réseaux</p>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -133,11 +116,11 @@
                 <li class="flex items-start gap-2"><span class="text-white mt-0.5">—</span> Mises à jour de bases de données clients en SQL</li>
                 <li class="flex items-start gap-2"><span class="text-white mt-0.5">—</span> Mise à jour de solutions SaaS</li>
                 <li class="flex items-start gap-2"><span class="text-white mt-0.5">—</span> Introduction au C++</li>
-                <a href="/portfolioo/rapport2.pdf"
-              class="inline-block border border-white px-6 py-3 text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 mt-4">
-              Rapport
-            </a>
               </ul>
+              <a href="/portfolioo/rapport2.pdf"
+                class="inline-block border border-white px-6 py-3 text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 mt-4">
+                Rapport
+              </a>
             </div>
             <div class="border border-zinc-800 rounded-lg p-6 bg-black hover:border-zinc-600 transition-all duration-300">
               <div class="flex justify-between items-start mb-4 flex-wrap gap-4">
@@ -150,11 +133,11 @@
               <ul class="space-y-2 text-zinc-400 text-sm">
                 <li class="flex items-start gap-2"><span class="text-white mt-0.5">—</span> Développement d'un site web avec Vue.js (front-end)</li>
                 <li class="flex items-start gap-2"><span class="text-white mt-0.5">—</span> Développement du back-end avec Laravel</li>
-                <a href="/portfolioo/rapport1.pdf"
-              class="inline-block border border-white px-6 py-3 text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 mt-4">
-              Rapport
-            </a>
               </ul>
+              <a href="/portfolioo/rapport1.pdf"
+                class="inline-block border border-white px-6 py-3 text-sm uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 mt-4">
+                Rapport
+              </a>
             </div>
           </div>
         </div>
@@ -168,8 +151,18 @@
                 <div class="absolute -left-8 top-2 w-2 h-2 bg-white rounded-full"></div>
                 <div class="border border-zinc-800 rounded-lg p-6 bg-black">
                   <div class="flex justify-between items-start mb-1 flex-wrap gap-2">
+                    <h4 class="font-semibold text-white">Licence Pro Web</h4>
+                    <span class="text-xs text-zinc-500">2026 — 2027</span>
+                  </div>
+                  <p class="text-zinc-500 text-sm">IUT · ANGERS</p>
+                </div>
+              </div>
+              <div class="relative">
+                <div class="absolute -left-8 top-2 w-2 h-2 bg-white rounded-full"></div>
+                <div class="border border-zinc-800 rounded-lg p-6 bg-black">
+                  <div class="flex justify-between items-start mb-1 flex-wrap gap-2">
                     <h4 class="font-semibold text-white">BTS SIO Option SLAM</h4>
-                    <span class="text-xs text-zinc-500">2023 — 2025</span>
+                    <span class="text-xs text-zinc-500">2024 — 2026</span>
                   </div>
                   <p class="text-zinc-500 text-sm">Lycée Nelson Mandela · Saint-Benoit</p>
                 </div>
@@ -179,7 +172,7 @@
                 <div class="border border-zinc-800 rounded-lg p-6 bg-black">
                   <div class="flex justify-between items-start mb-1 flex-wrap gap-2">
                     <h4 class="font-semibold text-white">BAC STI2D / BAC Général</h4>
-                    <span class="text-xs text-zinc-500">2020 — 2023</span>
+                    <span class="text-xs text-zinc-500">2021 — 2024</span>
                   </div>
                   <p class="text-zinc-500 text-sm">Lycée Amiral Bouvet · Saint-Benoit</p>
                 </div>
@@ -189,7 +182,7 @@
                 <div class="border border-zinc-800 rounded-lg p-6 bg-black">
                   <div class="flex justify-between items-start mb-1 flex-wrap gap-2">
                     <h4 class="font-semibold text-white">Brevet des Collèges</h4>
-                    <span class="text-xs text-zinc-500">2016 — 2020</span>
+                    <span class="text-xs text-zinc-500">2018 — 2021</span>
                   </div>
                   <p class="text-zinc-500 text-sm">Collège Amiral Bouvet · Saint-Benoit</p>
                 </div>
@@ -282,7 +275,7 @@
               </span>
               <span class="text-xs text-zinc-600">{{ article.date }}</span>
             </div>
-            <span v-if="article.new" class="inline-block bg-white text-black text-xs font-bold px-2 py-0.5 rounded mb-3 uppercase tracking-wide"></span>
+            <span v-if="article.new" class="inline-block bg-white text-black text-xs font-bold px-2 py-0.5 rounded mb-3 uppercase tracking-wide">Nouveau</span>
             <h3 class="font-bold text-base mb-3 text-white group-hover:text-zinc-300 transition-colors leading-snug">
               {{ article.title }}
             </h3>
@@ -357,7 +350,7 @@
               </span>
               <span class="text-xs text-zinc-600">{{ article.date }}</span>
             </div>
-            <span v-if="article.new" class="inline-block bg-white text-black text-xs font-bold px-2 py-0.5 rounded mb-3 uppercase tracking-wide"></span>
+            <span v-if="article.new" class="inline-block bg-white text-black text-xs font-bold px-2 py-0.5 rounded mb-3 uppercase tracking-wide">Nouveau</span>
             <!-- Badge thématique -->
             <span class="inline-block border border-zinc-700 px-2 py-0.5 rounded text-xs text-zinc-500 uppercase tracking-wide mb-3 ml-2">
               {{ article.tag }}
@@ -404,8 +397,8 @@
     <!-- Footer -->
     <footer class="py-8 px-4 border-t border-zinc-900">
       <div class="max-w-6xl mx-auto flex justify-between items-center flex-wrap gap-4">
-        <p class="text-zinc-600 text-xs uppercase tracking-widest">Abdou Isaac — Portfolio 2025</p>
-        <p class="text-zinc-700 text-xs">BTS SIO Option SLAM</p>
+        <p class="text-zinc-600 text-xs uppercase tracking-widest">Abdou Isaac — Portfolio 2026</p>
+        <p class="text-zinc-700 text-xs">Licence Pro Web</p>
       </div>
     </footer>
   </div>
